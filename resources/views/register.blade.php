@@ -17,6 +17,7 @@
         <input type="password" name="password_confirmation" placeholder="Confirm Password">
 
         <button type="submit">Register</button>
+         <p>Already have an account? <a href="{{ route('login') }}">Login here</a></p>
     </form>
 </div>
 @endsection
